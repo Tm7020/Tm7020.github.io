@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A WPI Romi robot project combining garbage detection, AprilTag alignment, load-cell weighing, and autonomous navigation.">
+  <meta name="theme-color" content="#101b2a">
+  <title>Garbage Searching & Removal Robot | Timothy MacKay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script defer src="../js/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="header-inner"><a class="wordmark" href="../index.html" aria-label="Timothy MacKay home"><span class="wordmark-mark">TM</span><span>Timothy MacKay</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Open navigation</span></button><nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation"><a href="../about.html">About</a><a href="../experience.html">Experience</a><a class="is-current" aria-current="page" href="../projects.html">Projects</a><a href="../about.html#skills">Skills</a><a href="../about.html#education">Education</a><a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a></nav></div></header>
+  <main id="main">
+    <section class="project-hero project-hero-no-image"><div class="project-hero-inner"><a class="back-link" href="../projects.html">← All projects</a><p class="eyebrow"><span class="status-dot"></span> MOBILE ROBOTICS · WPI RBE 2002</p><h1>Garbage searching,<br><span class="text-accent">weighing & removal.</span></h1><p class="page-lead">A Romi-based autonomous robot that finds a target, aligns, weighs an object, and navigates to a selected drop-off location.</p><div class="project-meta"><span>WPI · RBE 2002</span><span>March — May 2026</span></div></div><div class="project-hero-mark" aria-hidden="true">SENSE<br>— ACT</div></section>
+    <section class="section project-detail-layout">
+      <aside class="project-facts"><p class="eyebrow eyebrow-dark">AT A GLANCE</p><dl><div><dt>Platform</dt><dd>Romi mobile robot</dd></div><div><dt>Perception</dt><dd>OpenMV camera · AprilTags</dd></div><div><dt>Interaction</dt><dd>Object weighing · drop-off navigation</dd></div></dl><div class="tag-list"><span>Embedded C++</span><span>Sensor fusion</span><span>Odometry</span><span>State machines</span></div></aside>
+      <div class="project-story"><p class="eyebrow eyebrow-dark">THE CHALLENGE</p><h2>Coordinate sensing, navigation, and interaction.</h2><p>The robot combines several behaviors into one task: search for a garbage can, approach and align using AprilTags, lift and weigh an object, then navigate to a drop-off point and release it.</p><p>I programmed vision-based target detection and a load-cell weighing routine, and integrated gyroscope, infrared, camera, and load-cell readings. Navigation used differential-drive odometry and a point-navigation controller. Filtering methods were used to make sensor readings more useful to the control logic.</p><h3>Behavior sequence</h3><ul class="detail-list"><li>Navigate and search for a target using camera input.</li><li>Approach and align with an AprilTag, with a recovery behavior for lost detections.</li><li>Lift and weigh the object with a load-cell-based routine.</li><li>Accept a selected drop-off point, navigate there, and complete the release sequence.</li></ul><p class="project-note">The supplied report documents development work and course experiments; no performance benchmark is claimed here.</p></div>
+    </section>
+    <nav class="project-next" aria-label="More projects"><a href="printer-environment.html"><span>PREVIOUS PROJECT</span>3D printer environment control <b aria-hidden="true">↗</b></a><a href="robotic-lift.html"><span>NEXT PROJECT</span>Robotic lift & manipulation <b aria-hidden="true">↗</b></a></nav>
+  </main>
+  <footer class="site-footer"><a class="wordmark wordmark-footer" href="../index.html"><span class="wordmark-mark">TM</span><span>Timothy MacKay</span></a><p>Engineering portfolio <span aria-hidden="true">·</span> WPI '28</p><a class="back-top" href="#main">Back to top ↑</a></footer>
+</body>
+</html>
