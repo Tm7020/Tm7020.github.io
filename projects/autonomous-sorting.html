@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A WPI four-degree-of-freedom robotic sorting project using computer vision, camera calibration, kinematics, and motion planning.">
+  <meta name="theme-color" content="#101b2a">
+  <title>Vision-Guided Object Sorting | Timothy MacKay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script defer src="../js/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="header-inner"><a class="wordmark" href="../index.html" aria-label="Timothy MacKay home"><span class="wordmark-mark">TM</span><span>Timothy MacKay</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Open navigation</span></button><nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation"><a href="../about.html">About</a><a href="../experience.html">Experience</a><a class="is-current" aria-current="page" href="../projects.html">Projects</a><a href="../about.html#skills">Skills</a><a href="../about.html#education">Education</a><a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a></nav></div></header>
+  <main id="main">
+    <section class="project-hero project-hero-with-image"><div class="project-hero-inner"><a class="back-link" href="../projects.html">← All projects</a><p class="eyebrow"><span class="status-dot"></span> ROBOTICS · COMPUTER VISION · WPI</p><h1>Vision-guided<br><span class="text-accent">object sorting.</span></h1><p class="page-lead">An autonomous color-sorting system that connects image-space detections to robot motion.</p><div class="project-meta"><span>WPI · RBE 3001</span><span>August — October 2026</span></div></div><div class="project-hero-photo"><img src="../assets/images/sorting-robot/robot-kinematics.png" alt="Coordinate frames used to model a four-degree-of-freedom robot arm"></div></section>
+    <section class="section project-detail-layout">
+      <aside class="project-facts"><p class="eyebrow eyebrow-dark">AT A GLANCE</p><dl><div><dt>Platform</dt><dd>OMX robotic manipulator</dd></div><div><dt>System</dt><dd>Four-degree-of-freedom arm</dd></div><div><dt>Task</dt><dd>Sort objects by color</dd></div></dl><div class="tag-list"><span>Camera calibration</span><span>HSV segmentation</span><span>Kinematics</span><span>Trajectory planning</span></div></aside>
+      <div class="project-story"><p class="eyebrow eyebrow-dark">THE CHALLENGE</p><h2>Bring camera coordinates into the robot’s world.</h2><p>The system needed to detect colored spherical objects in camera frames, estimate their positions, and plan pick-and-place motions. This required coordinating image processing, robot kinematics, calibration, and trajectory generation.</p><p>I modeled forward and inverse kinematics using Denavit–Hartenberg parameters, calibrated the camera, and developed image processing for color segmentation, workspace masking, centroid detection, and perspective correction. The resulting detections were transformed into task-space coordinates for manipulation.</p><h3>System flow</h3><ul class="detail-list"><li>Calibrate the camera and relate image coordinates to the robot workspace.</li><li>Segment target colors and locate object centroids within a defined workspace.</li><li>Use kinematic models and motion planning to generate pick-and-place sequences.</li><li>Organize robot, camera, and image-processing responsibilities into a modular software structure.</li></ul></div>
+    </section>
+    <section class="section media-section"><div class="media-caption"><p class="eyebrow eyebrow-dark">CALIBRATION & WORKSPACE</p><p>Calibration frames and workspace geometry provided the image-to-task-space reference for object localization.</p></div><figure class="media-frame media-frame-light"><img src="../assets/images/sorting-robot/camera-calibration.png" alt="Camera calibration and workspace coordinate visualization"><figcaption>Camera calibration frames visualized in the sorting robot workspace.</figcaption></figure></section>
+    <nav class="project-next" aria-label="More projects"><a href="adhesive-dispensing.html"><span>PREVIOUS PROJECT</span>Custom adhesive dispensing <b aria-hidden="true">↗</b></a><a href="printer-environment.html"><span>NEXT PROJECT</span>3D printer environment control <b aria-hidden="true">↗</b></a></nav>
+  </main>
+  <footer class="site-footer"><a class="wordmark wordmark-footer" href="../index.html"><span class="wordmark-mark">TM</span><span>Timothy MacKay</span></a><p>Engineering portfolio <span aria-hidden="true">·</span> WPI '28</p><a class="back-top" href="#main">Back to top ↑</a></footer>
+</body>
+</html>

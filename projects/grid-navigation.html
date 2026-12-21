@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Raspberry Pi Pico robot project using Dijkstra's algorithm and a modular state machine for autonomous grid navigation.">
+  <meta name="theme-color" content="#101b2a">
+  <title>Grid-Navigating Robot | Timothy MacKay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script defer src="../js/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="header-inner"><a class="wordmark" href="../index.html" aria-label="Timothy MacKay home"><span class="wordmark-mark">TM</span><span>Timothy MacKay</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Open navigation</span></button><nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation"><a href="../about.html">About</a><a href="../experience.html">Experience</a><a class="is-current" aria-current="page" href="../projects.html">Projects</a><a href="../about.html#skills">Skills</a><a href="../about.html#education">Education</a><a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a></nav></div></header>
+  <main id="main">
+    <section class="project-hero project-hero-no-image"><div class="project-hero-inner"><a class="back-link" href="../projects.html">← All projects</a><p class="eyebrow"><span class="status-dot"></span> EMBEDDED ROBOTICS · WPI RBE 100X</p><h1>Autonomous<br><span class="text-accent">grid navigation.</span></h1><p class="page-lead">A Raspberry Pi Pico-based robot that plans grid routes, follows waypoints, and responds to obstacles.</p><div class="project-meta"><span>WPI · RBE 100X</span><span>October — December 2024</span></div></div><div class="project-hero-mark" aria-hidden="true">PLAN<br>— NAVIGATE</div></section>
+    <section class="section project-detail-layout">
+      <aside class="project-facts"><p class="eyebrow eyebrow-dark">AT A GLANCE</p><dl><div><dt>Controller</dt><dd>Raspberry Pi Pico</dd></div><div><dt>Language</dt><dd>Python</dd></div><div><dt>Navigation</dt><dd>Dijkstra path planning · line following</dd></div></dl><div class="tag-list"><span>Graph algorithms</span><span>State machines</span><span>Ultrasonic sensing</span><span>Embedded robotics</span></div></aside>
+      <div class="project-story"><p class="eyebrow eyebrow-dark">THE CHALLENGE</p><h2>Plan a route, then execute it on the grid.</h2><p>The project extended a line-following robot with grid-level route planning. Given a destination, the robot computes a shortest path, turns the path into a sequence of waypoints, and navigates to the goal.</p><p>I implemented Dijkstra’s algorithm for grid navigation and connected its output to intersection detection, direction selection, and line-following behavior. The robot used an ultrasonic sensor to detect obstacles and a modular state machine to coordinate motion and turning.</p><h3>Navigation sequence</h3><ul class="detail-list"><li>Represent the grid and identify valid destinations.</li><li>Compute a shortest path and store its waypoints.</li><li>Use intersection detection to advance through the planned route.</li><li>Coordinate line following and timed turns through explicit robot states.</li></ul></div>
+    </section>
+    <nav class="project-next" aria-label="More projects"><a href="fruit-harvesting.html"><span>PREVIOUS PROJECT</span>Autonomous fruit-harvesting robot <b aria-hidden="true">↗</b></a><a href="../projects.html"><span>BACK TO</span>All projects <b aria-hidden="true">↗</b></a></nav>
+  </main>
+  <footer class="site-footer"><a class="wordmark wordmark-footer" href="../index.html"><span class="wordmark-mark">TM</span><span>Timothy MacKay</span></a><p>Engineering portfolio <span aria-hidden="true">·</span> WPI '28</p><a class="back-top" href="#main">Back to top ↑</a></footer>
+</body>
+</html>

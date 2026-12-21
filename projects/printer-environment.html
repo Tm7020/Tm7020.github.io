@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal Raspberry Pi project for temperature and ventilation control in a 3D printer enclosure.">
+  <meta name="theme-color" content="#101b2a">
+  <title>3D Printer Environment Control | Timothy MacKay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script defer src="../js/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="header-inner"><a class="wordmark" href="../index.html" aria-label="Timothy MacKay home"><span class="wordmark-mark">TM</span><span>Timothy MacKay</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Open navigation</span></button><nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation"><a href="../about.html">About</a><a href="../experience.html">Experience</a><a class="is-current" aria-current="page" href="../projects.html">Projects</a><a href="../about.html#skills">Skills</a><a href="../about.html#education">Education</a><a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a></nav></div></header>
+  <main id="main">
+    <section class="project-hero project-hero-with-image"><div class="project-hero-inner"><a class="back-link" href="../projects.html">← All projects</a><p class="eyebrow"><span class="status-dot"></span> PERSONAL PROJECT · EMBEDDED CONTROLS</p><h1>3D printer<br><span class="text-accent">environment control.</span></h1><p class="page-lead">A closed-loop temperature and ventilation system for a high-temperature 3D printer enclosure.</p><div class="project-meta"><span>Personal project</span><span>May — July 2026</span></div></div><div class="project-hero-photo"><img src="../assets/images/printer-enclosure/printer-setup.jpg" alt="3D printer enclosure setup with environmental control components"></div></section>
+    <section class="section project-detail-layout">
+      <aside class="project-facts"><p class="eyebrow eyebrow-dark">AT A GLANCE</p><dl><div><dt>Controller</dt><dd>Raspberry Pi</dd></div><div><dt>Inputs</dt><dd>Temperature sensing</dd></div><div><dt>Outputs</dt><dd>Fan and heater control</dd></div></dl><div class="tag-list"><span>Embedded programming</span><span>Median filtering</span><span>Hysteresis</span><span>3D printing</span></div></aside>
+      <div class="project-story"><p class="eyebrow eyebrow-dark">THE CHALLENGE</p><h2>Stabilize a changing environment.</h2><p>This personal project adds automatic temperature and ventilation control to a printer enclosure used for high-temperature filament printing. The control loop uses temperature sensing to coordinate fan and heater actuation.</p><p>To make the response less sensitive to noisy readings, I used median filtering and hysteresis. I designed custom mounts for the enclosure and incorporated activated-carbon and HEPA filtration as components of the ventilation setup.</p><p>The supplied project notes report maintaining an enclosure temperature of approximately 40&nbsp;°C. This is a temperature-control result only, not a measured filtration or exposure-safety claim.</p><h3>Design focus</h3><ul class="detail-list"><li>Read temperature and apply filtering before control decisions.</li><li>Use hysteresis for stable fan and heater switching.</li><li>Package the controller, ventilation, and filtration hardware within the enclosure.</li><li>Design and print custom mounting hardware.</li></ul></div>
+    </section>
+    <section class="section gallery-section"><div class="gallery-heading"><p class="eyebrow eyebrow-dark">BUILD DETAILS</p><h2>Control hardware<br>& enclosure layout.</h2></div><div class="gallery-grid"><figure><img src="../assets/images/printer-enclosure/controller-and-fan.png" alt="Raspberry Pi controller and exterior fan installed on the enclosure"><figcaption>Controller and exterior fan setup.</figcaption></figure><figure><img src="../assets/images/printer-enclosure/filter-mount.png" alt="Filter and fan mount inside the 3D printer enclosure"><figcaption>Filter and fan mount inside the enclosure.</figcaption></figure></div></section>
+    <nav class="project-next" aria-label="More projects"><a href="autonomous-sorting.html"><span>PREVIOUS PROJECT</span>Vision-guided object sorting <b aria-hidden="true">↗</b></a><a href="garbage-removal.html"><span>NEXT PROJECT</span>Garbage searching & removal <b aria-hidden="true">↗</b></a></nav>
+  </main>
+  <footer class="site-footer"><a class="wordmark wordmark-footer" href="../index.html"><span class="wordmark-mark">TM</span><span>Timothy MacKay</span></a><p>Engineering portfolio <span aria-hidden="true">·</span> WPI '28</p><a class="back-top" href="#main">Back to top ↑</a></footer>
+</body>
+</html>
