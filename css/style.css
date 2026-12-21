@@ -298,7 +298,7 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.045em; }
 .gallery-heading h2 { margin: 0; font-size: 2.15rem; line-height: 1.1; }
 .gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .gallery-grid figure { margin: 0; padding: .75rem; background: #e4e9e3; }
-.gallery-grid img { width: 100%; height: 260px; object-fit: cover; }
+.gallery-grid img { width: 100%; height: 260px; object-fit: contain; }
 .gallery-grid figcaption { margin: .65rem .15rem .1rem; }
 .project-next { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); background: #f1eae8; }
 .project-next a { position: relative; display: flex; min-height: 120px; justify-content: center; flex-direction: column; padding: 1.2rem max(1.5rem, calc((100% - var(--page-width)) / 2)); color: #23384a; font-family: var(--font-display); font-size: 1rem; font-weight: 700; text-decoration: none; }
@@ -309,7 +309,10 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.045em; }
 .project-media-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .project-media-grid-single { grid-template-columns: minmax(0, 760px); }
 .project-media-grid .media-frame { min-width: 0; }
-.project-media-grid video { display: block; width: 100%; max-height: 470px; background: #101b2a; }
+.project-media-grid img { width: 100%; height: 240px; object-fit: contain; background: #edf0ed; }
+.project-media-grid video { display: block; width: 100%; height: 300px; object-fit: contain; background: #101b2a; }
+.rack-fea-frame { width: min(100%, 960px); margin: 1.5rem auto 0; }
+.rack-fea-frame img { width: 100%; height: auto; max-height: none; object-fit: contain; }
 .document-links { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 1.2rem; }
 .project-next a + a b { right: auto; left: max(1.5rem, calc((100% - var(--page-width)) / 2)); }
 
@@ -427,7 +430,8 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.045em; }
   .gallery-grid { grid-template-columns: 1fr; }
   .gallery-grid img { height: 230px; }
   .project-media-grid, .project-media-grid-single { grid-template-columns: 1fr; }
-  .project-media-grid video { max-height: 260px; }
+  .project-media-grid video { height: 220px; max-height: 220px; }
+  .project-media-grid img { height: 220px; }
   .project-next { grid-template-columns: 1fr; }
   .project-next a { min-height: 90px; padding: 1rem 1.25rem; font-size: .9rem; }
   .project-next a + a { align-items: start; text-align: left; border-top: 1px solid var(--line); border-left: 0; }
