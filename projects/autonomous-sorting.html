@@ -21,7 +21,28 @@
       <aside class="project-facts"><p class="eyebrow eyebrow-dark">AT A GLANCE</p><dl><div><dt>Platform</dt><dd>OMX robotic manipulator</dd></div><div><dt>System</dt><dd>Four-degree-of-freedom arm</dd></div><div><dt>Task</dt><dd>Sort objects by color</dd></div></dl><div class="tag-list"><span>Camera calibration</span><span>HSV segmentation</span><span>Kinematics</span><span>Trajectory planning</span></div></aside>
       <div class="project-story"><p class="eyebrow eyebrow-dark">THE CHALLENGE</p><h2>Bring camera coordinates into the robot’s world.</h2><p>The system needed to detect colored spherical objects in camera frames, estimate their positions, and plan pick-and-place motions. This required coordinating image processing, robot kinematics, calibration, and trajectory generation.</p><p>I modeled forward and inverse kinematics using Denavit–Hartenberg parameters, calibrated the camera, and developed image processing for color segmentation, workspace masking, centroid detection, and perspective correction. The resulting detections were transformed into task-space coordinates for manipulation.</p><h3>System flow</h3><ul class="detail-list"><li>Calibrate the camera and relate image coordinates to the robot workspace.</li><li>Segment target colors and locate object centroids within a defined workspace.</li><li>Use kinematic models and motion planning to generate pick-and-place sequences.</li><li>Organize robot, camera, and image-processing responsibilities into a modular software structure.</li></ul></div>
     </section>
-    <section class="section media-section"><div class="media-caption"><p class="eyebrow eyebrow-dark">CALIBRATION & WORKSPACE</p><p>Calibration frames and workspace geometry provided the image-to-task-space reference for object localization.</p></div><figure class="media-frame media-frame-light"><img src="../assets/images/sorting-robot/camera-calibration.png" alt="Camera calibration and workspace coordinate visualization"><figcaption>Camera calibration frames visualized in the sorting robot workspace.</figcaption></figure></section>
+    <section class="section media-section project-media-section">
+      <div class="media-caption"><p class="eyebrow eyebrow-dark">DEMONSTRATIONS & CALIBRATION</p><p>Supplied videos show the image-processing demonstration and final robot behavior; calibration frames support the workspace model.</p></div>
+      <div class="project-media-grid">
+        <figure class="media-frame media-frame-light">
+          <video controls preload="metadata" poster="../assets/videos/sorting-color-thresholder-poster.jpg" aria-label="Color thresholder demonstration for the autonomous sorting robot">
+            <source src="../assets/videos/sorting-color-thresholder.mp4" type="video/mp4">
+            <source src="../assets/videos/sorting-color-thresholder.webm" type="video/webm">
+            Your browser does not support embedded video.
+          </video>
+          <figcaption>Color thresholder demonstration.</figcaption>
+        </figure>
+        <figure class="media-frame media-frame-light">
+          <video controls preload="metadata" poster="../assets/videos/sorting-robot-poster.jpg" aria-label="Final demonstration of the autonomous sorting robot">
+            <source src="../assets/videos/sorting-robot-demo.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
+          <figcaption>Final robot demonstration.</figcaption>
+        </figure>
+        <figure class="media-frame media-frame-light"><img src="../assets/images/sorting-robot/camera-calibration.png" alt="Camera calibration and workspace coordinate visualization"><figcaption>Camera calibration frames visualized in the sorting robot workspace.</figcaption></figure>
+        <figure class="media-frame media-frame-light"><img src="../assets/images/sorting-robot/robot-kinematics.png" alt="Coordinate frames used to model the sorting robot arm"><figcaption>Four-degree-of-freedom coordinate-frame model.</figcaption></figure>
+      </div>
+    </section>
     <nav class="project-next" aria-label="More projects"><a href="adhesive-dispensing.html"><span>PREVIOUS PROJECT</span>Custom adhesive dispensing <b aria-hidden="true">↗</b></a><a href="printer-environment.html"><span>NEXT PROJECT</span>3D printer environment control <b aria-hidden="true">↗</b></a></nav>
   </main>
   <footer class="site-footer"><a class="wordmark wordmark-footer" href="../index.html"><span class="wordmark-mark">TM</span><span>Timothy MacKay</span></a><p>Engineering portfolio <span aria-hidden="true">·</span> WPI '28</p><a class="back-top" href="#main">Back to top ↑</a></footer>
