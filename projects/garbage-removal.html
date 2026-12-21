@@ -21,6 +21,22 @@
       <aside class="project-facts"><p class="eyebrow eyebrow-dark">AT A GLANCE</p><dl><div><dt>Platform</dt><dd>Romi mobile robot</dd></div><div><dt>Perception</dt><dd>OpenMV camera · AprilTags</dd></div><div><dt>Interaction</dt><dd>Object weighing · drop-off navigation</dd></div></dl><div class="tag-list"><span>Embedded C++</span><span>Sensor fusion</span><span>Odometry</span><span>State machines</span></div></aside>
       <div class="project-story"><p class="eyebrow eyebrow-dark">THE CHALLENGE</p><h2>Coordinate sensing, navigation, and interaction.</h2><p>The robot combines several behaviors into one task: search for a garbage can, approach and align using AprilTags, lift and weigh an object, then navigate to a drop-off point and release it.</p><p>I programmed vision-based target detection and a load-cell weighing routine, and integrated gyroscope, infrared, camera, and load-cell readings. Navigation used differential-drive odometry and a point-navigation controller. Filtering methods were used to make sensor readings more useful to the control logic.</p><h3>Behavior sequence</h3><ul class="detail-list"><li>Navigate and search for a target using camera input.</li><li>Approach and align with an AprilTag, with a recovery behavior for lost detections.</li><li>Lift and weigh the object with a load-cell-based routine.</li><li>Accept a selected drop-off point, navigate there, and complete the release sequence.</li></ul><p class="project-note">The supplied report documents development work and course experiments; no performance benchmark is claimed here.</p></div>
     </section>
+    <section class="section media-section project-media-section">
+      <div class="media-caption"><p class="eyebrow eyebrow-dark">DEMONSTRATION & DOCUMENTATION</p><p>The supplied final robot demo and course reports document the robot’s navigation and sensor integration work.</p></div>
+      <div class="project-media-grid project-media-grid-single">
+        <figure class="media-frame media-frame-light">
+          <video controls preload="metadata" poster="../assets/videos/garbage-removal-poster.jpg" aria-label="Final demonstration of the garbage searching, weighing, and removal robot">
+            <source src="../assets/videos/garbage-removal-demo.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
+          <figcaption>Final robot demonstration.</figcaption>
+        </figure>
+      </div>
+      <div class="document-links">
+        <a class="text-link" href="../assets/documents/rbe2002-final-lab-report.pdf" target="_blank" rel="noopener">RBE 2002 final lab report <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="../assets/documents/rbe100x-dijkstra-report.pdf" target="_blank" rel="noopener">Grid navigation / Dijkstra report <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
     <nav class="project-next" aria-label="More projects"><a href="printer-environment.html"><span>PREVIOUS PROJECT</span>3D printer environment control <b aria-hidden="true">↗</b></a><a href="robotic-lift.html"><span>NEXT PROJECT</span>Robotic lift & manipulation <b aria-hidden="true">↗</b></a></nav>
   </main>
   <footer class="site-footer"><a class="wordmark wordmark-footer" href="../index.html"><span class="wordmark-mark">TM</span><span>Timothy MacKay</span></a><p>Engineering portfolio <span aria-hidden="true">·</span> WPI '28</p><a class="back-top" href="#main">Back to top ↑</a></footer>

@@ -23,7 +23,10 @@ The site presents verified information from the supplied portfolio notes and ré
 │   └── robotic-lift.html
 ├── assets/
 │   ├── Timothy-MacKay-Resume.pdf
-│   └── images/
+│   ├── images/
+│   ├── videos/
+│   ├── media/
+│   └── documents/
 ├── css/style.css
 └── js/script.js
 ```
@@ -34,6 +37,7 @@ The site presents verified information from the supplied portfolio notes and ré
 - For a project with a detail page, update its file under `projects/` and its matching card in `projects.html`. Keep facts, dates, technologies, and results grounded in the source résumé, portfolio notes, or project documentation.
 - Project source material was supplied separately from this repository. The original source files are not changed or copied wholesale into the site. Add only media that is suitable for public release.
 - To add an image, place an authorized web-ready image under `assets/images/` and link to it with a relative path. Include useful alt text, and keep file sizes practical for mobile connections. Do not publish employer drawings, production details, or project imagery without approval.
+- Browser-ready project demos are stored under `assets/videos/`; MOV conversions are optimized MP4 copies. Keep each original MOV, HEIC, PDF, or design source outside the repository unchanged. WebM clips include an MP4 fallback where practical.
 - Replace `assets/Timothy-MacKay-Resume.pdf` with the current public résumé to update the résumé links. Confirm that any personal contact details and employer information in the PDF are intended for public access.
 - Use paths relative to each HTML file rather than root-absolute paths. This keeps assets and links working when GitHub Pages serves the repository as a project site.
 
